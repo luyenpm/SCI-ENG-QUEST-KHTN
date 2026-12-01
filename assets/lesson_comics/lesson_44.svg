@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#24081c"/>
+      <stop offset="100%" stop-color="#471137"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#f43f5e" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="820" height="380" fill="url(#bg)"/>
+  <rect width="820" height="380" fill="url(#grid)"/>
+  <!-- Comic Speed Corner Accent -->
+  <polygon points="0,0 180,0 120,380 0,380" fill="#f43f5e" fill-opacity="0.08"/>
+  <polygon points="820,0 660,0 715,380 820,380" fill="#38bdf8" fill-opacity="0.08"/>
+  <!-- Unique Scientific Hero Illustration -->
+  
+      <circle cx="428" cy="185" r="151" fill="none" stroke="#f43f5e" stroke-opacity="0.22" stroke-width="3" stroke-dasharray="12,8" transform="rotate(292 428 185)"/>
+      <circle cx="428" cy="185" r="179" fill="none" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="2" stroke-dasharray="6,10" transform="rotate(-292 428 185)"/>
+      
+              <g stroke="#f43f5e" stroke-width="14" stroke-linecap="round">
+                <line x1="335" y1="110" x2="395" y2="245"/><line x1="395" y1="110" x2="335" y2="245"/>
+                <line x1="435" y1="115" x2="485" y2="240" stroke="#38bdf8"/><line x1="485" y1="115" x2="435" y2="240" stroke="#38bdf8"/>
+              </g>
+              <text x="410" y="274" fill="#fde047" font-size="18" font-weight="900" text-anchor="middle" font-family="monospace">2n CHROMOSOMES • MITOSIS &amp; MEIOSIS</text>
+  <!-- Comic Frame Header Badge -->
+  <rect x="20" y="18" width="150" height="32" rx="10" fill="#f43f5e" />
+  <text x="95" y="39" fill="#0f172a" font-size="14" font-weight="900" text-anchor="middle" font-family="system-ui">CH.12 • LESSON 44</text>
+  <!-- Bottom Comic Caption Banner -->
+  <rect x="18" y="302" width="784" height="62" rx="12" fill="#070f20e6" stroke="#f43f5e" stroke-width="2"/>
+  <text x="34" y="328" fill="#ffffff" font-size="18" font-weight="900" font-family="system-ui">Sexual Chromosomes and Sex Determination</text>
+  <text x="34" y="351" fill="#f43f5e" font-size="13" font-weight="700" font-family="system-ui">Bài 44 • Nhiễm sắc thể giới tính và Cơ chế xác định   |  Sexual chromosome  •  Autosome  •  Non-homol</text>
+</svg>

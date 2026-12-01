@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#150b2e"/>
+      <stop offset="100%" stop-color="#2b1354"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#c084fc" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="820" height="380" fill="url(#bg)"/>
+  <rect width="820" height="380" fill="url(#grid)"/>
+  <!-- Comic Speed Corner Accent -->
+  <polygon points="0,0 180,0 120,380 0,380" fill="#c084fc" fill-opacity="0.08"/>
+  <polygon points="820,0 660,0 715,380 820,380" fill="#22d3ee" fill-opacity="0.08"/>
+  <!-- Unique Scientific Hero Illustration -->
+  
+      <circle cx="392" cy="185" r="109" fill="none" stroke="#c084fc" stroke-opacity="0.22" stroke-width="3" stroke-dasharray="12,8" transform="rotate(138 392 185)"/>
+      <circle cx="392" cy="185" r="137" fill="none" stroke="#22d3ee" stroke-opacity="0.16" stroke-width="2" stroke-dasharray="6,10" transform="rotate(-138 392 185)"/>
+      
+              <rect x="230" y="180" width="360" height="85" fill="#c084fc33"/>
+              <line x1="230" y1="180" x2="590" y2="180" stroke="#7dd3fc" stroke-width="3"/>
+              <line x1="280" y1="255" x2="410" y2="180" stroke="#fb7185" stroke-width="6"/>
+              <line x1="410" y1="180" x2="540" y2="255" stroke="#fde047" stroke-width="7"/>
+              <text x="410" y="125" fill="#fde047" font-size="21" font-weight="900" text-anchor="middle" font-family="monospace">TOTAL INTERNAL REFLECTION (i &gt; θc)</text>
+  <!-- Comic Frame Header Badge -->
+  <rect x="20" y="18" width="150" height="32" rx="10" fill="#c084fc" />
+  <text x="95" y="39" fill="#0f172a" font-size="14" font-weight="900" text-anchor="middle" font-family="system-ui">CH.2 • LESSON 6</text>
+  <!-- Bottom Comic Caption Banner -->
+  <rect x="18" y="302" width="784" height="62" rx="12" fill="#070f20e6" stroke="#c084fc" stroke-width="2"/>
+  <text x="34" y="328" fill="#ffffff" font-size="18" font-weight="900" font-family="system-ui">Total Internal Reflection</text>
+  <text x="34" y="351" fill="#c084fc" font-size="13" font-weight="700" font-family="system-ui">Bài 6 • Phản xạ toàn phần  |  Angle of incidence (i)  •  Cladding  •  Core</text>
+</svg>
